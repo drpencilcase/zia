@@ -1289,7 +1289,7 @@
     "property": "extensions.downloads.openai_compat_api_key",
     "placeholder": "Paste your compatible API key",
     "defaultValue": "",
-    "description": "API key for a custom OpenAI-compatible server. The model list loads once this is set.",
+    "description": "API key for a custom OpenAI-compatible server. Leave empty if it needs none.",
     "conditions": [
       {
         "if": {

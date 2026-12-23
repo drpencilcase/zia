@@ -137,7 +137,8 @@ Some examples, in the form "original name, tab title, domain -> new name"
 
   async function suggestName(context, signal) {
     const ai = provider();
-    if (!ai.local && ai.key.length < 10) {
+    // (a self-hosted OpenAI-compatible server often needs no key)
+    if (!ai.local && ai.id !== "openai_compat" && ai.key.length < 10) {
       throw new Error(`add a ${ai.label} API key in Zia's settings`);
     }
     if (!mayAsk()) {
