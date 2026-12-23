@@ -1330,17 +1330,12 @@
     "operator": "AND"
   },
   {
-    "type": "dropdown",
+    "type": "string",
     "label": "Endpoint model",
     "property": "extensions.downloads.openai_compat_model",
+    "placeholder": "openai/gpt-4.1-mini",
     "defaultValue": "openai/gpt-4.1-mini",
-    "description": "Models advertised by your endpoint. The list is fetched when an API key is set.",
-    "options": [
-      {
-        "value": "openai/gpt-4.1-mini",
-        "label": "openai/gpt-4.1-mini"
-      }
-    ],
+    "description": "The model name your endpoint expects, typed exactly as it calls it.",
     "conditions": [
       {
         "if": {

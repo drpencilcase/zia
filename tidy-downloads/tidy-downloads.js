@@ -58,7 +58,7 @@
   // ---------- the AI services
   function provider() {
     const id = pref("ai_provider", "mistral") || "mistral";
-    const model = (name, fallback) => pref(name, fallback) || fallback;
+    const model = (name, fallback) => String(pref(name, fallback) || "").trim() || fallback;
     switch (id) {
       case "openai":
         return { id, label: "OpenAI", key: pref("openai_api_key"), url: "https://api.openai.com/v1/chat/completions", model: model("openai_model", "gpt-4.1-mini") };
